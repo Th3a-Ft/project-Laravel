@@ -12,7 +12,7 @@ Route::get('/product', function () {
 });
 
 Route::get('/product/{id}', function (int $id) {
-    return 'Fiche du produits '.$id;
+    return 'Fiche du produit '.$id;
 });
 
 Route::get('/cart', function () {
