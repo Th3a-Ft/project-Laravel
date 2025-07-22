@@ -6,7 +6,7 @@
     <title>Hello</title>
 </head>
 <body>
-    <h1>Hello World from Laravel v9.1.0 !</h1>
+    <h1>Hello World from Laravel v12 !</h1>
     
 </body>
 </html>
