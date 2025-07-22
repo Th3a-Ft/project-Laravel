@@ -7,11 +7,11 @@ use Illuminate\Http\Request;
 class ProductController extends Controller
 {
     public function show(){
-        return 'Product Controller';
+        return view('product-list');
     }
 
     public function productDetail(int $id){
-        return 'Product Controller '.$id;
+        return view('product-details',["id"=>$id]);
     }
 }
 

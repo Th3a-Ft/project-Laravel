@@ -13,9 +13,4 @@ Route::get('/product', [ProductController::class,'show']);
 
 Route::get('/product/{id}', [ProductController::class,'productDetail']);
 
-
-/* Route::get('/product/{id}', function (int $id) {
-    return 'Fiche du produit '.$id;
-}); */
-
 Route::get('/cart', [CartController::class,'show']);
